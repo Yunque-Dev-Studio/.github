@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Yunque-Dev-Studio/.github/main/GitHub_Profile_Banner.svg" alt="Yunque Dev Studio — digital services, cybersecurity, and print & 3D from Puerto Rico" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Yunque-Dev-Studio/.github/main/GitHub_Profile_Banner.svg?v=20261127" alt="Yunque Dev Studio — digital services, cybersecurity, and print & 3D from Puerto Rico" width="100%"></p>
 
 <p align="center"><a href="https://yunquedevstudio.com">Digital Services</a> · <a href="https://yds.dev">YDS.dev</a> · <a href="mailto:hola@yunquedevstudio.com">Contact</a></p>
 
@@ -15,7 +15,3 @@ Cybersecurity assessments, penetration testing, security audits, and technology 
 ## Print & 3D
 
 Commercial print products, including business cards and stickers, plus 3D-printed display stands and custom pieces.
-
----
-
-<p align="center"><a href="https://www.instagram.com/yunquedevstudio/">Instagram</a> · <a href="https://www.linkedin.com/company/129314015/">LinkedIn</a> · <a href="https://www.facebook.com/people/Yunque-Dev-Studio/61590506800972/">Facebook</a></p>
