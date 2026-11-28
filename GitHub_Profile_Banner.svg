@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">Yunque Dev Studio — Build with purpose</title>
+  <desc id="desc">A new visual identity for Yunque Dev Studio's digital, cybersecurity, print and 3D work.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b1a"/>
+      <stop offset="1" stop-color="#1c2925"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e2f27a"/>
+      <stop offset="1" stop-color="#a5d949"/>
+    </linearGradient>
+    <pattern id="grain" width="64" height="64" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="7" r="1" fill="#f0f1df" fill-opacity=".12"/>
+      <circle cx="45" cy="38" r="1" fill="#f0f1df" fill-opacity=".08"/>
+    </pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="35"/></filter>
+  </defs>
+  <rect width="1600" height="520" rx="24" fill="url(#background)"/>
+  <circle cx="1450" cy="25" r="235" fill="#e5f27b" fill-opacity=".12" filter="url(#soft)"/>
+  <circle cx="62" cy="520" r="265" fill="#f16f55" fill-opacity=".11" filter="url(#soft)"/>
+  <rect width="1600" height="520" rx="24" fill="url(#grain)"/>
+  <path d="M0 428H1600" stroke="#f1f0df" stroke-opacity=".1"/>
+
+  <g transform="translate(110 112)">
+    <path d="M22 40h182v182H22z" fill="#202d28" stroke="#f1f0df" stroke-opacity=".22" stroke-width="2"/>
+    <path d="M42 201V61h38v102l51-62 49 62v38l-49-61-51 61z" fill="url(#lime)"/>
+    <path d="M42 224h138" stroke="#ef7157" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="204" cy="40" r="8" fill="#ef7157"/>
+    <circle cx="22" cy="222" r="8" fill="#e2f27a"/>
+  </g>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="385" y="151" fill="#dfe5d5" font-size="18" font-weight="700" letter-spacing="5">PUERTO RICO · USA</text>
+    <text x="380" y="237" fill="#f8f7eb" font-size="64" font-weight="750" letter-spacing="-2">Yunque Dev Studio</text>
+    <text x="384" y="302" fill="url(#lime)" font-size="33" font-weight="750" letter-spacing=".4">Build with purpose.</text>
+    <text x="384" y="351" fill="#d5ddd2" font-size="21">Digital services · Cybersecurity · Print &amp; 3D</text>
+    <rect x="384" y="388" width="420" height="3" rx="1.5" fill="#ef7157"/>
+    <text x="384" y="423" fill="#aab7ad" font-size="15" font-weight="650" letter-spacing="2">yunquedevstudio.com</text>
+  </g>
+
+  <g transform="translate(1130 92)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 174 170 58l113 116M170 58v241m0-125 112-112 116 112M170 174l-96 96" stroke="#e8eddb" stroke-opacity=".29" stroke-width="3"/>
+    <circle cx="52" cy="174" r="24" fill="#1c2925" stroke="#e2f27a" stroke-width="4"/>
+    <circle cx="170" cy="58" r="24" fill="#1c2925" stroke="#ef7157" stroke-width="4"/>
+    <circle cx="283" cy="174" r="24" fill="#1c2925" stroke="#e2f27a" stroke-width="4"/>
+    <circle cx="170" cy="299" r="31" fill="#e2f27a" stroke="#e2f27a" stroke-width="4"/>
+    <circle cx="74" cy="270" r="17" fill="#ef7157" stroke="#ef7157" stroke-width="4"/>
+    <circle cx="398" cy="174" r="17" fill="#ef7157" stroke="#ef7157" stroke-width="4"/>
+    <path d="M160 294h20m-10-10v30" stroke="#233128" stroke-width="5"/>
+  </g>
+  <g fill="#e2f27a">
+    <circle cx="1035" cy="93" r="3"/><circle cx="1080" cy="407" r="3"/><circle cx="1515" cy="390" r="3"/><circle cx="925" cy="470" r="3"/>
+  </g>
+</svg>
