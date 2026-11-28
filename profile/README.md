@@ -1,6 +1,6 @@
 <h1 align="center">Yunque Dev Studio</h1>
 
-<p align="center"><strong>Software · Web Applications · Digital Experiences</strong><br>Based in Puerto Rico</p>
+<p align="center"><strong>Websites · Web & Mobile Apps · SaaS</strong><br>Based in Puerto Rico</p>
 
 <p align="center"><a href="https://yunquedevstudio.com">Visit our website</a> · <a href="mailto:hola@yunquedevstudio.com">Contact us</a></p>
 
@@ -8,7 +8,9 @@
 
 ## What We Build
 
-Yunque Dev Studio builds software, web applications, and digital experiences for businesses.
+- **Websites & landing pages** — responsive, mobile-optimized experiences for businesses.
+- **Web and mobile apps** — connected web, Android, and iOS experiences, including app-store publishing.
+- **SaaS MVPs** — product validation and the first version of a software-as-a-service product, with custom UI/UX, core features, and deployment.
 
 ## Connect
 
