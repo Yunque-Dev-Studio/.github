@@ -1,33 +1,21 @@
-<h1 align="center">Yunque Dev Studio LLC</h1>
-
-<p align="center"><strong>Digital Services · Technology · Cybersecurity · Print & 3D</strong><br>Puerto Rico</p>
-
-<p align="center">We build digital products, help businesses improve their security, and create practical print solutions.</p>
+<p align="center"><img src="https://raw.githubusercontent.com/Yunque-Dev-Studio/.github/main/GitHub_Profile_Banner.svg" alt="Yunque Dev Studio — digital services, cybersecurity, and print & 3D from Puerto Rico" width="100%"></p>
 
 <p align="center"><a href="https://yunquedevstudio.com">Digital Services</a> · <a href="https://yds.dev">YDS.dev</a> · <a href="mailto:hola@yunquedevstudio.com">Contact</a></p>
 
 ---
 
-## What We Do
+## Digital Services
 
-### Digital Services · yunquedevstudio.com
+Websites and e-commerce, custom software, web and mobile apps, SaaS MVPs, digital marketing, SEO, hosting, and maintenance.
 
-- Business websites and e-commerce stores.
-- Custom software, web applications, and Android and iOS apps.
-- SaaS MVP planning and development.
-- Digital marketing, SEO, hosting, and website maintenance.
+## Cybersecurity & Technology
 
-### Technology & Cybersecurity · yds.dev
+Cybersecurity assessments, penetration testing, security audits, and technology product development. Security and compliance products are in development.
 
-- Cybersecurity assessments, penetration testing, and security audits.
-- SaaS and business technology product development.
-- Security and compliance products in development.
+## Print & 3D
 
-### Print & 3D
+Commercial print products, including business cards and stickers, plus 3D-printed display stands and custom pieces.
 
-- Commercial print products, including business cards and stickers.
-- 3D-printed display stands and custom pieces.
+---
 
-## Connect
-
-[Website](https://yunquedevstudio.com) · [YDS.dev](https://yds.dev) · [Email](mailto:hola@yunquedevstudio.com) · [Instagram](https://www.instagram.com/yunquedevstudio/) · [LinkedIn](https://www.linkedin.com/company/129314015/) · [Facebook](https://www.facebook.com/people/Yunque-Dev-Studio/61590506800972/)
+<p align="center"><a href="https://www.instagram.com/yunquedevstudio/">Instagram</a> · <a href="https://www.linkedin.com/company/129314015/">LinkedIn</a> · <a href="https://www.facebook.com/people/Yunque-Dev-Studio/61590506800972/">Facebook</a></p>
